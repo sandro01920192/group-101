@@ -1,0 +1,30 @@
+#main {
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    border: 2px solid black;
+
+    animation: changeColor 3s infinite;
+}
+
+@keyframes changeColor {
+    0% {
+        background-color: red;
+    }
+
+    25% {
+        background-color: blue;
+    }
+
+    50% {
+        background-color: green;
+    }
+
+    75% {
+        background-color: yellow;
+    }
+
+    100% {
+        background-color: red;
+    }
+}
