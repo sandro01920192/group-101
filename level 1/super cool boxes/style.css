@@ -1,0 +1,22 @@
+.box{
+    width:150px;
+    height:150px;
+    font-size:8em;
+    text-align:center;
+    border-radius:15px;
+}
+#box1{
+    background-color:rgb(255, 78, 78)
+}
+#box2{
+    background-color:rgb(255, 167, 5)
+}
+#box3{
+background-color:rgb(255, 255, 29)
+}
+#box4{
+    background-color:rgb(0, 255, 0)
+}
+.container{
+    display:flex
+}
