@@ -1,0 +1,12 @@
+.container{
+   height: 300px;
+   width: 300px;
+   display: grid;
+   grid-template-columns: 100px 100px 100px 100px ;
+   grid-template-rows: 100px 100px 100px 100px ;
+}
+
+.box{
+    background-color:greenyellow;
+    border: dashed  rgb(36, 164, 0)  2px
+}
